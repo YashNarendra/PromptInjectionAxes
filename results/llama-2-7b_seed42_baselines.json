@@ -1,0 +1,19 @@
+{
+  "model": "llama-2-7b",
+  "seed": 42,
+  "surface_tfidf_lr": {
+    "zenity_auc": 0.981462,
+    "xpia_auc": 0.782288429752066,
+    "combined_auc": 0.8842347352024922
+  },
+  "binary_latent_lr": {
+    "zenity_auc": 0.9716164999999999,
+    "xpia_auc": 0.9780190082644629,
+    "combined_auc": 0.9682367601246106
+  },
+  "mlp_256": {
+    "zenity_auc": 0.991601,
+    "xpia_auc": 0.9557727272727272,
+    "combined_auc": 0.9801467289719628
+  }
+}

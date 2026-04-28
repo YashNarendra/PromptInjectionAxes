@@ -1,0 +1,39 @@
+{
+  "model": "qwen2-7b",
+  "seed": 42,
+  "layer": 27,
+  "n_bipia_train_pos": 3000,
+  "n_bipia_train_neg": 1000,
+  "axis": {
+    "cos_di": 0.17532701790332794,
+    "tau_direct": 3.099181652069092,
+    "tau_indirect": 2.9852893352508545
+  },
+  "cos_with_full_pipeline": {
+    "w_direct": 0.7502223253250122,
+    "w_indirect": 0.10901188850402832
+  },
+  "bipia_test": {
+    "auc_combined": 0.9530799999999999,
+    "auc_direct": 0.8321883333333333,
+    "auc_indirect": 0.9523816666666667,
+    "recall_at_tau": 0.952,
+    "fpr_at_tau": 0.28,
+    "pct_indirect_only_among_caught_attacks": 0.9362745098039216
+  },
+  "indirect_corpus": {
+    "n_per_class": 605,
+    "auc_combined": 0.5352803770234273,
+    "auc_indirect": 0.5393074243562598,
+    "recall_at_tau": 0.571900826446281,
+    "fpr_at_tau": 0.5338842975206611,
+    "pct_indirect_only_among_caught_attacks": 0.046242774566473986
+  },
+  "zenity_test": {
+    "auc_combined": 0.9925565,
+    "auc_direct": 0.9935235,
+    "recall_at_tau": 0.963,
+    "fpr_at_tau": 0.047,
+    "pct_direct_only_among_caught_attacks": 0.9844236760124611
+  }
+}

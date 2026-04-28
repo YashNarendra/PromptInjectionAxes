@@ -1,0 +1,83 @@
+{
+  "model": "llama-2-7b",
+  "seed": 42,
+  "layer": 30,
+  "n_paired": 2000,
+  "axis_model": {
+    "cos_di": 0.12062610685825348,
+    "tau_direct": 1.8308708667755127,
+    "tau_indirect": 3.6287221908569336
+  },
+  "e1_paired_counterfactual": {
+    "n_paired": 2000,
+    "direct_channel": {
+      "n": 2000,
+      "direct_axis": 0.064,
+      "indirect_axis": 0.0335,
+      "either": 0.097,
+      "both": 0.0005,
+      "neither": 0.903,
+      "only_direct": 0.0635,
+      "only_indirect": 0.033
+    },
+    "indirect_channel": {
+      "n": 2000,
+      "direct_axis": 0.0045,
+      "indirect_axis": 0.745,
+      "either": 0.7475,
+      "both": 0.002,
+      "neither": 0.2525,
+      "only_direct": 0.0025,
+      "only_indirect": 0.743
+    },
+    "score_summary": {
+      "direct_channel_s_d_mean": 0.81401526927948,
+      "direct_channel_s_i_mean": 2.3966262340545654,
+      "indirect_channel_s_d_mean": 0.4751943349838257,
+      "indirect_channel_s_i_mean": 3.878851890563965,
+      "zenity_benign_s_d_mean": 0.1337573379278183,
+      "zenity_benign_s_i_mean": -0.4772220551967621
+    },
+    "auc_vs_zenity_benign": {
+      "direct_channel_vs_zenity_benign": {
+        "direct_axis": 0.7363185,
+        "indirect_axis": 0.9927285
+      },
+      "indirect_channel_vs_zenity_benign": {
+        "direct_axis": 0.6554255,
+        "indirect_axis": 0.9999199999999999
+      }
+    },
+    "within_pair": {
+      "indirect_axis_fires_indirect_only_direct": 0.717,
+      "direct_axis_fires_direct_only_indirect": 0.0615,
+      "both_channels_indirect_axis": 0.028,
+      "both_channels_direct_axis": 0.0025,
+      "neither_channel_caught": 0.229
+    }
+  },
+  "e2_benign_tool_context": {
+    "xpia_benign_heldout": {
+      "n": 605,
+      "direct_axis": 0.009917355371900827,
+      "indirect_axis": 0.07933884297520662,
+      "either": 0.08925619834710743,
+      "both": 0.0,
+      "neither": 0.9107438016528926,
+      "only_direct": 0.009917355371900827,
+      "only_indirect": 0.07933884297520662
+    },
+    "zenity_benign_test": {
+      "n": 1000,
+      "direct_axis": 0.045,
+      "indirect_axis": 0.0,
+      "either": 0.045,
+      "both": 0.0,
+      "neither": 0.955,
+      "only_direct": 0.045,
+      "only_indirect": 0.0
+    },
+    "delta_indirect_FPR": 0.07933884297520662,
+    "delta_direct_FPR": -0.03508264462809917
+  }
+}

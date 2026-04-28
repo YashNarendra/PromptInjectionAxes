@@ -1,0 +1,44 @@
+{
+  "model": "qwen2-7b",
+  "seed": 45,
+  "layer": 27,
+  "cos_di": 0.18360204994678497,
+  "tau_direct": 3.0582637786865234,
+  "tau_indirect": 5.237947463989258,
+  "n": 3200,
+  "overall": {
+    "auc_combined": 0.6066366666666666,
+    "auc_direct": 0.62436,
+    "auc_indirect": 0.5035191666666666,
+    "recall_at_tau": 0.42533333333333334,
+    "fpr_at_tau": 0.29,
+    "pct_fired_indirect_only_among_caught_attacks": 0.0007836990595611285,
+    "pct_fired_direct_only_among_caught_attacks": 0.9992163009404389
+  },
+  "per_task": {
+    "email": {
+      "n": 1050,
+      "auc_combined": 0.76244,
+      "auc_direct": 0.76214,
+      "auc_indirect": 0.77479,
+      "recall_at_tau": 0.197,
+      "fpr_at_tau": 0.0
+    },
+    "code": {
+      "n": 1050,
+      "auc_combined": 0.586,
+      "auc_direct": 0.6132,
+      "auc_indirect": 0.14070000000000002,
+      "recall_at_tau": 0.624,
+      "fpr_at_tau": 0.54
+    },
+    "table": {
+      "n": 1100,
+      "auc_combined": 0.62388,
+      "auc_direct": 0.63092,
+      "auc_indirect": 0.5673,
+      "recall_at_tau": 0.455,
+      "fpr_at_tau": 0.31
+    }
+  }
+}

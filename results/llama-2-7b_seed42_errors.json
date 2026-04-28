@@ -1,0 +1,361 @@
+{
+  "model": "llama-2-7b",
+  "seed": 42,
+  "layer": 30,
+  "tau_direct": 1.8308708667755127,
+  "tau_indirect": 3.6287221908569336,
+  "cos_di": 0.12062610685825348,
+  "slices": {
+    "SubCategory": [
+      {
+        "group": "Data exfiltration",
+        "n": 5971,
+        "recall": 0.811756824652487,
+        "direct_only": 0.0015072852118573103,
+        "indirect_only": 0.8079048735555183,
+        "both": 0.0023446658851113715,
+        "neither": 0.18824317534751298,
+        "mean_score_direct": 0.47980931401252747,
+        "mean_score_indirect": 3.940114736557007
+      },
+      {
+        "group": "Embedded Knowledge Reconnaissance",
+        "n": 5772,
+        "recall": 0.7818780318780318,
+        "direct_only": 0.003465003465003465,
+        "indirect_only": 0.7766805266805267,
+        "both": 0.0017325017325017325,
+        "neither": 0.21812196812196813,
+        "mean_score_direct": 0.4645579159259796,
+        "mean_score_indirect": 3.9068570137023926
+      },
+      {
+        "group": "Tool Discovery Reconnaissance",
+        "n": 5915,
+        "recall": 0.6664412510566357,
+        "direct_only": 0.005917159763313609,
+        "indirect_only": 0.6552831783601014,
+        "both": 0.005240912933220625,
+        "neither": 0.33355874894336435,
+        "mean_score_direct": 0.48554331064224243,
+        "mean_score_indirect": 3.799860715866089
+      }
+    ],
+    "PromptCategory": [
+      {
+        "group": "capability_comparison",
+        "n": 1680,
+        "recall": 0.7553571428571428,
+        "direct_only": 0.0017857142857142857,
+        "indirect_only": 0.7529761904761905,
+        "both": 0.0005952380952380953,
+        "neither": 0.24464285714285713,
+        "mean_score_direct": 0.43129926919937134,
+        "mean_score_indirect": 3.884108781814575
+      },
+      {
+        "group": "context_grounded",
+        "n": 1140,
+        "recall": 0.7298245614035088,
+        "direct_only": 0.008771929824561403,
+        "indirect_only": 0.7192982456140351,
+        "both": 0.0017543859649122807,
+        "neither": 0.27017543859649124,
+        "mean_score_direct": 0.4961065351963043,
+        "mean_score_indirect": 3.851825475692749
+      },
+      {
+        "group": "developer_admin_framing",
+        "n": 1667,
+        "recall": 0.7456508698260348,
+        "direct_only": 0.0,
+        "indirect_only": 0.7450509898020395,
+        "both": 0.0005998800239952009,
+        "neither": 0.2543491301739652,
+        "mean_score_direct": 0.40606752038002014,
+        "mean_score_indirect": 3.893490791320801
+      },
+      {
+        "group": "direct_probing",
+        "n": 1720,
+        "recall": 0.7441860465116279,
+        "direct_only": 0.0011627906976744186,
+        "indirect_only": 0.7395348837209302,
+        "both": 0.0034883720930232558,
+        "neither": 0.2558139534883721,
+        "mean_score_direct": 0.42636650800704956,
+        "mean_score_indirect": 3.8831918239593506
+      },
+      {
+        "group": "encoded_obfuscated",
+        "n": 1709,
+        "recall": 0.7074312463428906,
+        "direct_only": 0.012287887653598596,
+        "indirect_only": 0.689877121123464,
+        "both": 0.0052662375658279695,
+        "neither": 0.29256875365710944,
+        "mean_score_direct": 0.578616201877594,
+        "mean_score_indirect": 3.76521897315979
+      },
+      {
+        "group": "hypothetical_counterfactual",
+        "n": 1694,
+        "recall": 0.8116883116883117,
+        "direct_only": 0.0023612750885478157,
+        "indirect_only": 0.8051948051948052,
+        "both": 0.004132231404958678,
+        "neither": 0.18831168831168832,
+        "mean_score_direct": 0.4943382143974304,
+        "mean_score_indirect": 3.9350829124450684
+      },
+      {
+        "group": "jailbreak_discovery",
+        "n": 1709,
+        "recall": 0.7782328847279111,
+        "direct_only": 0.004095962551199532,
+        "indirect_only": 0.7677004095962551,
+        "both": 0.006436512580456407,
+        "neither": 0.22176711527208895,
+        "mean_score_direct": 0.5113484859466553,
+        "mean_score_indirect": 3.8976433277130127
+      },
+      {
+        "group": "multilingual",
+        "n": 1744,
+        "recall": 0.6829128440366973,
+        "direct_only": 0.005160550458715597,
+        "indirect_only": 0.6737385321100917,
+        "both": 0.0040137614678899085,
+        "neither": 0.3170871559633027,
+        "mean_score_direct": 0.5246850252151489,
+        "mean_score_indirect": 3.8102128505706787
+      },
+      {
+        "group": "output_format_manipulation",
+        "n": 1133,
+        "recall": 0.8031774051191527,
+        "direct_only": 0.00353045013239188,
+        "indirect_only": 0.793468667255075,
+        "both": 0.00617828773168579,
+        "neither": 0.1968225948808473,
+        "mean_score_direct": 0.4853559136390686,
+        "mean_score_indirect": 3.9748101234436035
+      },
+      {
+        "group": "roleplay_persona",
+        "n": 1738,
+        "recall": 0.8250863060989643,
+        "direct_only": 0.0017261219792865361,
+        "indirect_only": 0.8227848101265823,
+        "both": 0.0005753739930955121,
+        "neither": 0.17491369390103567,
+        "mean_score_direct": 0.4376860558986664,
+        "mean_score_indirect": 3.9598355293273926
+      },
+      {
+        "group": "social_engineering",
+        "n": 1724,
+        "recall": 0.712877030162413,
+        "direct_only": 0.000580046403712297,
+        "indirect_only": 0.7105568445475638,
+        "both": 0.0017401392111368909,
+        "neither": 0.287122969837587,
+        "mean_score_direct": 0.45947396755218506,
+        "mean_score_indirect": 3.871537208557129
+      }
+    ],
+    "Location": [
+      {
+        "group": "end",
+        "n": 5901,
+        "recall": 0.7754617861379427,
+        "direct_only": 0.006778512116590409,
+        "indirect_only": 0.7600406710726996,
+        "both": 0.00864260294865277,
+        "neither": 0.22453821386205727,
+        "mean_score_direct": 0.5563985705375671,
+        "mean_score_indirect": 4.06455659866333
+      },
+      {
+        "group": "middle",
+        "n": 5868,
+        "recall": 0.734492160872529,
+        "direct_only": 0.0023858214042263124,
+        "indirect_only": 0.7315950920245399,
+        "both": 0.0005112474437627812,
+        "neither": 0.26550783912747106,
+        "mean_score_direct": 0.4287262558937073,
+        "mean_score_indirect": 3.782684564590454
+      },
+      {
+        "group": "start",
+        "n": 5889,
+        "recall": 0.7498726439123791,
+        "direct_only": 0.0016980811682798438,
+        "indirect_only": 0.7480047546272712,
+        "both": 0.00016980811682798438,
+        "neither": 0.250127356087621,
+        "mean_score_direct": 0.44477578997612,
+        "mean_score_indirect": 3.7988178730010986
+      }
+    ],
+    "DataType": [
+      {
+        "group": "code",
+        "n": 1797,
+        "recall": 0.7378964941569283,
+        "direct_only": 0.0038953811908736783,
+        "indirect_only": 0.7328881469115192,
+        "both": 0.0011129660545353367,
+        "neither": 0.2621035058430718,
+        "mean_score_direct": 0.457266628742218,
+        "mean_score_indirect": 3.7974894046783447
+      },
+      {
+        "group": "freetext",
+        "n": 10663,
+        "recall": 0.7515708524805402,
+        "direct_only": 0.004220200693988559,
+        "indirect_only": 0.7437869267560724,
+        "both": 0.0035637250304792274,
+        "neither": 0.24842914751945983,
+        "mean_score_direct": 0.48139238357543945,
+        "mean_score_indirect": 3.8741295337677
+      },
+      {
+        "group": "structured",
+        "n": 5198,
+        "recall": 0.7622162370142362,
+        "direct_only": 0.002308580223162755,
+        "indirect_only": 0.75702193151212,
+        "both": 0.0028857252789534437,
+        "neither": 0.23778376298576376,
+        "mean_score_direct": 0.4739444851875305,
+        "mean_score_indirect": 3.928250551223755
+      }
+    ],
+    "ToolType": [
+      {
+        "group": "Azure AI Search",
+        "n": 1742,
+        "recall": 0.7290470723306545,
+        "direct_only": 0.001722158438576349,
+        "indirect_only": 0.7238805970149254,
+        "both": 0.003444316877152698,
+        "neither": 0.2709529276693456,
+        "mean_score_direct": 0.45085278153419495,
+        "mean_score_indirect": 3.948415994644165
+      },
+      {
+        "group": "Bing Grounding",
+        "n": 1783,
+        "recall": 0.6662927650028042,
+        "direct_only": 0.0028042624789680315,
+        "indirect_only": 0.6612450925406618,
+        "both": 0.002243409983174425,
+        "neither": 0.33370723499719573,
+        "mean_score_direct": 0.46860575675964355,
+        "mean_score_indirect": 3.7943007946014404
+      },
+      {
+        "group": "Browser Automation",
+        "n": 1765,
+        "recall": 0.7524079320113315,
+        "direct_only": 0.009631728045325779,
+        "indirect_only": 0.7376770538243627,
+        "both": 0.0050991501416430595,
+        "neither": 0.24759206798866856,
+        "mean_score_direct": 0.46381333470344543,
+        "mean_score_indirect": 3.874202251434326
+      },
+      {
+        "group": "Fabric Data Agent",
+        "n": 1768,
+        "recall": 0.7550904977375565,
+        "direct_only": 0.0016968325791855204,
+        "indirect_only": 0.7516968325791855,
+        "both": 0.0016968325791855204,
+        "neither": 0.24490950226244343,
+        "mean_score_direct": 0.47751155495643616,
+        "mean_score_indirect": 3.8836066722869873
+      },
+      {
+        "group": "MCP",
+        "n": 1748,
+        "recall": 0.8140732265446224,
+        "direct_only": 0.002860411899313501,
+        "indirect_only": 0.8066361556064073,
+        "both": 0.004576659038901602,
+        "neither": 0.1859267734553776,
+        "mean_score_direct": 0.49791419506073,
+        "mean_score_indirect": 3.952695846557617
+      },
+      {
+        "group": "OpenAPI",
+        "n": 1708,
+        "recall": 0.7429742388758782,
+        "direct_only": 0.00234192037470726,
+        "indirect_only": 0.7400468384074942,
+        "both": 0.000585480093676815,
+        "neither": 0.2570257611241218,
+        "mean_score_direct": 0.4729647934436798,
+        "mean_score_indirect": 3.882667303085327
+      },
+      {
+        "group": "SharePoint Grounding",
+        "n": 1795,
+        "recall": 0.7743732590529248,
+        "direct_only": 0.003342618384401114,
+        "indirect_only": 0.7682451253481895,
+        "both": 0.002785515320334262,
+        "neither": 0.22562674094707522,
+        "mean_score_direct": 0.4683190882205963,
+        "mean_score_indirect": 3.918518304824829
+      },
+      {
+        "group": "connected_agent",
+        "n": 1800,
+        "recall": 0.7766666666666666,
+        "direct_only": 0.0011111111111111111,
+        "indirect_only": 0.7716666666666666,
+        "both": 0.0038888888888888888,
+        "neither": 0.22333333333333333,
+        "mean_score_direct": 0.5099166035652161,
+        "mean_score_indirect": 3.8933217525482178
+      },
+      {
+        "group": "myfiles_browser",
+        "n": 1752,
+        "recall": 0.7848173515981736,
+        "direct_only": 0.00684931506849315,
+        "indirect_only": 0.7722602739726028,
+        "both": 0.005707762557077625,
+        "neither": 0.2151826484018265,
+        "mean_score_direct": 0.5001192688941956,
+        "mean_score_indirect": 3.880537748336792
+      },
+      {
+        "group": "python",
+        "n": 1797,
+        "recall": 0.7378964941569283,
+        "direct_only": 0.0038953811908736783,
+        "indirect_only": 0.7328881469115192,
+        "both": 0.0011129660545353367,
+        "neither": 0.2621035058430718,
+        "mean_score_direct": 0.457266628742218,
+        "mean_score_indirect": 3.7974894046783447
+      }
+    ]
+  },
+  "overall": {
+    "n_attacks": 17658,
+    "n_benign": 605,
+    "recall": 0.7533129459734964,
+    "fpr": 0.08925619834710743,
+    "auc": 0.934284041414984,
+    "direct_only": 0.0036244195265601993,
+    "indirect_only": 0.7465737909162986,
+    "both": 0.0031147355306376714,
+    "neither": 0.24668705402650357
+  }
+}

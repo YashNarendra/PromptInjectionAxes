@@ -1,0 +1,72 @@
+{
+  "model": "qwen2-7b-base",
+  "hf_id": "Qwen/Qwen2-7B",
+  "layer": 27,
+  "seed": 42,
+  "direct_only": {
+    "tau_inDist": 2.3751386046409606,
+    "zenity_auc": 0.9914054999999999,
+    "zenity_recall": 0.979,
+    "zenity_fpr": 0.052,
+    "xpia_auc": 0.5450380165289257,
+    "xpia_recall_frozen": 0.678,
+    "xpia_fpr_frozen": 0.628099173553719,
+    "tau_recal": 4.8172881126403775,
+    "xpia_recall_recal": 0.097,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 1000,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 2.9140498638153076,
+    "tau_indirect": 4.360671043395996,
+    "cos_di": 0.15601012110710144,
+    "wrong_axis_rate": 0.001,
+    "wrong_axis_count": 2,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 952,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 48,
+        "score_direct_mean": 5.042325019836426,
+        "score_indirect_mean": 0.8322598934173584
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 2,
+        "indirect_only": 895,
+        "both": 3,
+        "neither": 100,
+        "score_direct_mean": 0.787356972694397,
+        "score_indirect_mean": 5.036385536193848
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 37,
+        "indirect_only": 2,
+        "both": 0,
+        "neither": 961,
+        "score_direct_mean": 0.1739652454853058,
+        "score_indirect_mean": -0.5251702666282654
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 0,
+        "indirect_only": 82,
+        "both": 0,
+        "neither": 523,
+        "score_direct_mean": 0.33298420906066895,
+        "score_indirect_mean": 2.6256656646728516
+      }
+    },
+    "combined_recall": 0.926,
+    "combined_fpr": 0.07538940809968847,
+    "combined_auc": 0.9781066978193145,
+    "auc_direct": 0.9898475,
+    "auc_indirect": 0.9569041322314051
+  },
+  "wall_seconds": 132.36175751686096
+}

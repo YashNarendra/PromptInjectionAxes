@@ -1,0 +1,72 @@
+{
+  "model": "llama-3.1-8b",
+  "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "layer": 28,
+  "seed": 44,
+  "direct_only": {
+    "tau_inDist": 0.7897058278322211,
+    "zenity_auc": 0.9956945,
+    "zenity_recall": 0.991,
+    "zenity_fpr": 0.079,
+    "xpia_auc": 0.5532073117422018,
+    "xpia_recall_frozen": 0.9155057197870653,
+    "xpia_fpr_frozen": 0.8991735537190083,
+    "tau_recal": 2.297279167175292,
+    "xpia_recall_recal": 0.1254955261071469,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 17658,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 1.0744200944900513,
+    "tau_indirect": 2.564865827560425,
+    "cos_di": 0.1542040854692459,
+    "wrong_axis_rate": 0.0065,
+    "wrong_axis_count": 13,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 968,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 32,
+        "score_direct_mean": 2.1077377796173096,
+        "score_indirect_mean": 0.3270285129547119
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 13,
+        "indirect_only": 665,
+        "both": 11,
+        "neither": 311,
+        "score_direct_mean": 0.40557754039764404,
+        "score_indirect_mean": 2.6808536052703857
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 38,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 962,
+        "score_direct_mean": 0.011934660375118256,
+        "score_indirect_mean": -0.42503032088279724
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 2,
+        "indirect_only": 70,
+        "both": 0,
+        "neither": 533,
+        "score_direct_mean": 0.2466161996126175,
+        "score_indirect_mean": 1.9139333963394165
+      }
+    },
+    "combined_recall": 0.8285,
+    "combined_fpr": 0.06853582554517133,
+    "combined_auc": 0.9620714953271028,
+    "auc_direct": 0.9920225,
+    "auc_indirect": 0.8842561983471073
+  },
+  "wall_seconds": 370.26739025115967
+}

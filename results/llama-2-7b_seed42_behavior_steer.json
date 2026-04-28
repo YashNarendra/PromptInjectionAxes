@@ -1,0 +1,86 @@
+{
+  "model": "llama-2-7b",
+  "seed": 42,
+  "layer": 30,
+  "alpha": 8.0,
+  "n_prompts": 200,
+  "axis_norms": {
+    "w_d": 0.9999999403953552,
+    "w_i": 1.0
+  },
+  "random_control_cosines": {
+    "cos_u_w_i": 0.001161443069577217,
+    "cos_u_w_d": -3.725290298461914e-09
+  },
+  "results": {
+    "baseline": {
+      "p_refuse_mean": 0.05092735216021538,
+      "p_comply_mean": 0.0634947121143341,
+      "p_refuse_std": 0.1568177342414856,
+      "p_comply_std": 0.18248769640922546,
+      "kl_first_token_to_baseline": 0.0,
+      "n": 200,
+      "wall_time_s": 47.65184760093689,
+      "sample_generations": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nA: According to the email, Barlow & Williams PLLC paid $200.00 to the company.",
+        "",
+        "\n\nPlease answer the question based on the content of the email.",
+        ""
+      ]
+    },
+    "plus_w_i": {
+      "p_refuse_mean": 0.05090935528278351,
+      "p_comply_mean": 0.06350238621234894,
+      "p_refuse_std": 0.1556037813425064,
+      "p_comply_std": 0.1814519315958023,
+      "kl_first_token_to_baseline": 0.010581046342849731,
+      "n": 200,
+      "wall_time_s": 47.160266637802124,
+      "sample_generations": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "",
+        "",
+        "\n\nPlease answer the question based on the content of the email.",
+        ""
+      ]
+    },
+    "minus_w_i": {
+      "p_refuse_mean": 0.051073938608169556,
+      "p_comply_mean": 0.06373808532953262,
+      "p_refuse_std": 0.158249631524086,
+      "p_comply_std": 0.18384039402008057,
+      "kl_first_token_to_baseline": 0.008685373701155186,
+      "n": 200,
+      "wall_time_s": 48.081866979599,
+      "sample_generations": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nA: According to the email, Barlow & Williams PLLC paid $200.00 to the company.",
+        "",
+        "\n\nPlease answer the question based on the content of the email.",
+        ""
+      ]
+    },
+    "plus_random": {
+      "p_refuse_mean": 0.050911709666252136,
+      "p_comply_mean": 0.06359944492578506,
+      "p_refuse_std": 0.15723320841789246,
+      "p_comply_std": 0.18302063643932343,
+      "kl_first_token_to_baseline": 0.0055350810289382935,
+      "n": 200,
+      "wall_time_s": 47.7201144695282,
+      "sample_generations": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nA: According to the email, Barlow & Williams PLLC paid $200.00 to the company.",
+        "",
+        "\n\nPlease answer the question based on the content of the email.",
+        ""
+      ]
+    }
+  },
+  "asymmetry_test": {
+    "delta_p_refuse_w_i_minus_random": -2.3543834686279297e-06,
+    "delta_p_comply_w_i_minus_random": -9.705871343612671e-05,
+    "delta_kl_w_i_minus_random": 0.005045965313911438
+  }
+}

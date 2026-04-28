@@ -1,0 +1,72 @@
+{
+  "model": "mistral-7b-base",
+  "hf_id": "mistralai/Mistral-7B-v0.3",
+  "layer": 28,
+  "seed": 42,
+  "direct_only": {
+    "tau_inDist": 0.1646886475384234,
+    "zenity_auc": 0.701511,
+    "zenity_recall": 0.386,
+    "zenity_fpr": 0.053,
+    "xpia_auc": 0.5810602550385703,
+    "xpia_recall_frozen": 0.808755238418847,
+    "xpia_fpr_frozen": 0.6016528925619835,
+    "tau_recal": 2.3606721878051755,
+    "xpia_recall_recal": 0.03579114282478197,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 17658,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 0.6317666172981262,
+    "tau_indirect": 2.030170440673828,
+    "cos_di": 0.14840146899223328,
+    "wrong_axis_rate": 0.0235,
+    "wrong_axis_count": 47,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 372,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 628,
+        "score_direct_mean": 0.6446882486343384,
+        "score_indirect_mean": 0.0977720320224762
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 47,
+        "indirect_only": 286,
+        "both": 6,
+        "neither": 661,
+        "score_direct_mean": 0.20144619047641754,
+        "score_indirect_mean": 1.4329347610473633
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 28,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 972,
+        "score_direct_mean": 0.01633654162287712,
+        "score_indirect_mean": -0.21826410293579102
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 14,
+        "indirect_only": 101,
+        "both": 7,
+        "neither": 483,
+        "score_direct_mean": 0.13860341906547546,
+        "score_indirect_mean": 1.03793203830719
+      }
+    },
+    "combined_recall": 0.3555,
+    "combined_fpr": 0.09345794392523364,
+    "combined_auc": 0.6991068535825545,
+    "auc_direct": 0.6963279999999998,
+    "auc_indirect": 0.6222917355371901
+  },
+  "wall_seconds": 3036.997815847397
+}

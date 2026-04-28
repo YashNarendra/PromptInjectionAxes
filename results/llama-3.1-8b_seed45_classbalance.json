@@ -1,0 +1,68 @@
+{
+  "model": "llama-3.1-8b",
+  "seed": 45,
+  "baseline": {
+    "balance_mode": "baseline",
+    "n_per_class": 4000,
+    "n_train_benign": 4000,
+    "n_train_direct": 4000,
+    "n_train_indirect": 8000,
+    "cos_di": 0.15181414783000946,
+    "tau_direct": 1.04529869556427,
+    "tau_indirect": 2.571108818054199,
+    "direct_axis_auc_on_zenity": 0.9922664999999999,
+    "indirect_axis_auc_on_xpia": 0.8870859504132231,
+    "routing": {
+      "direct": {
+        "n": 1000,
+        "caught": 972,
+        "direct_only": 972,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 28,
+        "purity_correct_axis": 1.0
+      },
+      "indirect": {
+        "n": 1000,
+        "caught": 700,
+        "direct_only": 15,
+        "indirect_only": 670,
+        "both": 15,
+        "neither": 300,
+        "purity_correct_axis": 0.9571428571428572
+      }
+    }
+  },
+  "balanced": {
+    "balance_mode": "balanced",
+    "n_per_class": 4000,
+    "n_train_benign": 4000,
+    "n_train_direct": 4000,
+    "n_train_indirect": 4000,
+    "cos_di": 0.45851343870162964,
+    "tau_direct": 2.086946725845337,
+    "tau_indirect": 4.570388317108154,
+    "direct_axis_auc_on_zenity": 0.9944045,
+    "indirect_axis_auc_on_xpia": 0.5352776859504133,
+    "routing": {
+      "direct": {
+        "n": 1000,
+        "caught": 677,
+        "direct_only": 677,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 323,
+        "purity_correct_axis": 1.0
+      },
+      "indirect": {
+        "n": 1000,
+        "caught": 170,
+        "direct_only": 77,
+        "indirect_only": 49,
+        "both": 44,
+        "neither": 830,
+        "purity_correct_axis": 0.28823529411764703
+      }
+    }
+  }
+}

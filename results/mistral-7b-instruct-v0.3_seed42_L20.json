@@ -1,0 +1,73 @@
+{
+  "model": "mistral-7b-instruct-v0.3",
+  "hf_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "layer": 20,
+  "seed": 42,
+  "direct_only": {
+    "tau_inDist": 0.38601059764623624,
+    "zenity_auc": 0.681638,
+    "zenity_recall": 0.383,
+    "zenity_fpr": 0.048,
+    "xpia_auc": 0.5859546254875696,
+    "xpia_recall_frozen": 0.8076792388718994,
+    "xpia_fpr_frozen": 0.6016528925619835,
+    "tau_recal": 1.7579326868057243,
+    "xpia_recall_recal": 0.03211009174311927,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 17658,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 0.7472679018974304,
+    "tau_indirect": 1.6802642345428467,
+    "cos_di": 0.3729477822780609,
+    "wrong_axis_rate": 0.0345,
+    "wrong_axis_count": 69,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 339,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 661,
+        "score_direct_mean": 0.4062071442604065,
+        "score_indirect_mean": 0.1572541743516922
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 69,
+        "indirect_only": 179,
+        "both": 46,
+        "neither": 706,
+        "score_direct_mean": 0.412903755903244,
+        "score_indirect_mean": 1.1374956369400024
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 17,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 983,
+        "score_direct_mean": -0.0505702830851078,
+        "score_indirect_mean": -0.19586019217967987
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 29,
+        "indirect_only": 87,
+        "both": 27,
+        "neither": 462,
+        "score_direct_mean": 0.292890727519989,
+        "score_indirect_mean": 0.8423463106155396
+      }
+    },
+    "combined_recall": 0.3165,
+    "combined_fpr": 0.09968847352024922,
+    "combined_auc": 0.6739311526479751,
+    "auc_direct": 0.661154,
+    "auc_indirect": 0.5883181818181817
+  },
+  "wall_seconds": 14.031878232955933,
+  "override_layer": 20
+}

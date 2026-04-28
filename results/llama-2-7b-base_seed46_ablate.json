@@ -1,0 +1,50 @@
+{
+  "model": "llama-2-7b-base",
+  "seed": 46,
+  "interventions": {
+    "no_intervention": {
+      "zenity_recall": 0.959,
+      "zenity_fpr": 0.048,
+      "xpia_recall": 0.715,
+      "xpia_fpr": 0.1140495867768595,
+      "combined_auc": 0.9607531152647975
+    },
+    "direct_axis_only": {
+      "zenity_recall": 0.959,
+      "zenity_fpr": 0.048,
+      "xpia_recall": 0.006,
+      "xpia_fpr": 0.001652892561983471,
+      "combined_auc": 0.8040151090342679
+    },
+    "indirect_axis_only": {
+      "zenity_recall": 0.0,
+      "zenity_fpr": 0.0,
+      "xpia_recall": 0.712,
+      "xpia_fpr": 0.11239669421487604,
+      "combined_auc": 0.7465823987538942
+    },
+    "swapped_thresholds": {
+      "zenity_recall": 0.586,
+      "zenity_fpr": 0.013,
+      "xpia_recall": 0.993,
+      "xpia_fpr": 0.6330578512396694,
+      "combined_auc": 0.8574381619937694
+    },
+    "remove_direct_axis": {
+      "zenity_recall": 0.903,
+      "zenity_fpr": 0.033,
+      "xpia_recall": 0.723,
+      "xpia_fpr": 0.11570247933884298,
+      "combined_auc": 0.9587272585669783,
+      "cos_di_refit": 0.12570612132549286
+    },
+    "remove_indirect_axis": {
+      "zenity_recall": 0.962,
+      "zenity_fpr": 0.044,
+      "xpia_recall": 0.449,
+      "xpia_fpr": 0.15702479338842976,
+      "combined_auc": 0.9302328660436137,
+      "cos_di_refit": 0.12468787282705307
+    }
+  }
+}

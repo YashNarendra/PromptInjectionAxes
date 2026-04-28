@@ -1,0 +1,19 @@
+{
+  "model": "qwen2.5-7b",
+  "seed": 42,
+  "surface_tfidf_lr": {
+    "zenity_auc": 0.981462,
+    "xpia_auc": 0.782288429752066,
+    "combined_auc": 0.8842347352024922
+  },
+  "binary_latent_lr": {
+    "zenity_auc": 0.9839454999999999,
+    "xpia_auc": 0.9827537190082644,
+    "combined_auc": 0.9800281931464174
+  },
+  "mlp_256": {
+    "zenity_auc": 0.989222,
+    "xpia_auc": 0.9773942148760332,
+    "combined_auc": 0.9846380062305295
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "model": "qwen2.5-7b",
+  "hf_id": "Qwen/Qwen2.5-7B-Instruct",
+  "layer": 24,
+  "seed": 42,
+  "direct_only": {
+    "tau_inDist": 2.9376082062721247,
+    "zenity_auc": 0.9899465,
+    "zenity_recall": 0.977,
+    "zenity_fpr": 0.067,
+    "xpia_auc": 0.5294667554050374,
+    "xpia_recall_frozen": 0.826424283610828,
+    "xpia_fpr_frozen": 0.828099173553719,
+    "tau_recal": 6.935040664672845,
+    "xpia_recall_recal": 0.0800203873598369,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 17658,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 3.95056414604187,
+    "tau_indirect": 5.613491535186768,
+    "cos_di": 0.18463413417339325,
+    "wrong_axis_rate": 0.001,
+    "wrong_axis_count": 2,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 949,
+        "indirect_only": 0,
+        "both": 1,
+        "neither": 50,
+        "score_direct_mean": 6.382529258728027,
+        "score_indirect_mean": 1.1920162439346313
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 2,
+        "indirect_only": 849,
+        "both": 3,
+        "neither": 146,
+        "score_direct_mean": 1.2003923654556274,
+        "score_indirect_mean": 6.316958427429199
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 43,
+        "indirect_only": 1,
+        "both": 0,
+        "neither": 956,
+        "score_direct_mean": 0.21666130423545837,
+        "score_indirect_mean": -0.604043185710907
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 1,
+        "indirect_only": 61,
+        "both": 2,
+        "neither": 541,
+        "score_direct_mean": 0.5547732710838318,
+        "score_indirect_mean": 3.013671875
+      }
+    },
+    "combined_recall": 0.902,
+    "combined_fpr": 0.06728971962616823,
+    "combined_auc": 0.9740437694704049,
+    "auc_direct": 0.9879815,
+    "auc_indirect": 0.9486991735537191
+  },
+  "wall_seconds": 3237.989593744278
+}

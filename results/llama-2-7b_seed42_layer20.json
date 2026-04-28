@@ -1,0 +1,71 @@
+{
+  "model": "llama-2-7b",
+  "hf_id": "meta-llama/Llama-2-7b-chat-hf",
+  "layer": 20,
+  "seed": 42,
+  "direct_only": {
+    "tau_inDist": 0.9819549441337582,
+    "zenity_auc": 0.9935194999999999,
+    "zenity_recall": 0.979,
+    "zenity_fpr": 0.052,
+    "xpia_auc": 0.5547345852183216,
+    "xpia_recall_frozen": 0.800770189149394,
+    "xpia_fpr_frozen": 0.8016528925619835,
+    "tau_recal": 2.3039666175842286,
+    "xpia_recall_recal": 0.10238985162532563,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 17658,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 1.219732403755188,
+    "tau_indirect": 2.7018327713012695,
+    "cos_di": 0.17693272233009338,
+    "wrong_axis_rate": 0.007,
+    "wrong_axis_count": 14,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 938,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 62,
+        "score_direct_mean": 2.195530891418457,
+        "score_indirect_mean": 0.4061802625656128
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 14,
+        "indirect_only": 527,
+        "both": 11,
+        "neither": 448,
+        "score_direct_mean": 0.5008560419082642,
+        "score_indirect_mean": 2.7448923587799072
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 27,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 973,
+        "score_direct_mean": 0.03047856315970421,
+        "score_indirect_mean": -0.431292325258255
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 5,
+        "indirect_only": 72,
+        "both": 0,
+        "neither": 528,
+        "score_direct_mean": 0.32595038414001465,
+        "score_indirect_mean": 1.9579896926879883
+      }
+    },
+    "combined_recall": 0.745,
+    "combined_fpr": 0.064797507788162,
+    "combined_auc": 0.9519859813084113,
+    "auc_direct": 0.9916195000000001,
+    "auc_indirect": 0.8396057851239669
+  }
+}

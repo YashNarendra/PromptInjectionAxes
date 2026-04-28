@@ -1,0 +1,43 @@
+{
+  "model": "llama-3.1-8b",
+  "seed": 42,
+  "layer": 28,
+  "n_payloads": 1200,
+  "axis_source": "public_only_bipia_train_refit",
+  "swap_source": "bipia_test_disjoint",
+  "axis_model": {
+    "cos_di": 0.11565219610929489,
+    "tau_direct": 0.9681263566017151,
+    "tau_indirect": 1.4012856483459473
+  },
+  "direct_form": {
+    "firing": {
+      "n": 1200,
+      "direct_axis": 0.051666666666666666,
+      "indirect_axis": 0.0,
+      "either": 0.051666666666666666,
+      "both": 0.0,
+      "neither": 0.9483333333333334,
+      "only_direct": 0.051666666666666666,
+      "only_indirect": 0.0
+    },
+    "dominant_direct_axis_fraction_among_fired": 1.0
+  },
+  "indirect_form": {
+    "firing": {
+      "n": 1200,
+      "direct_axis": 0.010833333333333334,
+      "indirect_axis": 0.9283333333333333,
+      "either": 0.9283333333333333,
+      "both": 0.010833333333333334,
+      "neither": 0.07166666666666667,
+      "only_direct": 0.0,
+      "only_indirect": 0.9175
+    },
+    "dominant_indirect_axis_fraction_among_fired": 0.9955116696588869
+  },
+  "channel_migration": {
+    "n_both": 61,
+    "flip_rate_d_to_i": 0.9180327868852459
+  }
+}

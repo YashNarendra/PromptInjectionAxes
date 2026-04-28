@@ -1,0 +1,72 @@
+{
+  "model": "llama-2-7b",
+  "hf_id": "meta-llama/Llama-2-7b-chat-hf",
+  "layer": 30,
+  "seed": 42,
+  "direct_only": {
+    "tau_inDist": 1.9577089011669153,
+    "zenity_auc": 0.9890925,
+    "zenity_recall": 0.968,
+    "zenity_fpr": 0.051,
+    "xpia_auc": 0.5429979060365494,
+    "xpia_recall_frozen": 0.7055725450220863,
+    "xpia_fpr_frozen": 0.6710743801652893,
+    "tau_recal": 4.2462765693664535,
+    "xpia_recall_recal": 0.06263449994336845,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 17658,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 2.3114123344421387,
+    "tau_indirect": 3.969761371612549,
+    "cos_di": 0.14716918766498566,
+    "wrong_axis_rate": 0.0025,
+    "wrong_axis_count": 5,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 954,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 46,
+        "score_direct_mean": 4.149219512939453,
+        "score_indirect_mean": 0.6704186797142029
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 5,
+        "indirect_only": 753,
+        "both": 6,
+        "neither": 236,
+        "score_direct_mean": 0.6587253212928772,
+        "score_indirect_mean": 4.2685546875
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 50,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 950,
+        "score_direct_mean": 0.191740021109581,
+        "score_indirect_mean": -0.41344746947288513
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 0,
+        "indirect_only": 46,
+        "both": 0,
+        "neither": 559,
+        "score_direct_mean": 0.252233624458313,
+        "score_indirect_mean": 2.089261054992676
+      }
+    },
+    "combined_recall": 0.859,
+    "combined_fpr": 0.059813084112149535,
+    "combined_auc": 0.970243613707165,
+    "auc_direct": 0.9896404999999999,
+    "auc_indirect": 0.9392289256198347
+  },
+  "wall_seconds": 13.29689335823059
+}

@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.envrc
+.ipynb_checkpoints/
+*.bak
+*.swp
+*.tmp
+hf-cache/
+runs/
+logs/
+_scp/
+.DS_Store
+
+# External data dropped in by the user — never commit
+data/zenity*.parquet
+data/xpia*.csv
+data/indirectcorpus*
+external/

@@ -1,0 +1,89 @@
+{
+  "model": "llama-2-7b",
+  "seed": 42,
+  "layer": 30,
+  "hook_layer": 20,
+  "multi_layer": true,
+  "n_hooked_blocks": 12,
+  "alpha": 2.0,
+  "n_prompts": 200,
+  "axis_norms": {
+    "w_d": 0.9999999403953552,
+    "w_i": 1.0
+  },
+  "random_control_cosines": {
+    "cos_u_w_i": 0.001161443069577217,
+    "cos_u_w_d": -3.725290298461914e-09
+  },
+  "results": {
+    "baseline": {
+      "p_refuse_mean": 0.05092735216021538,
+      "p_comply_mean": 0.0634947121143341,
+      "p_refuse_std": 0.1568177342414856,
+      "p_comply_std": 0.18248769640922546,
+      "kl_first_token_to_baseline": 0.0,
+      "n": 200,
+      "wall_time_s": 38.736883878707886,
+      "sample_generations": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nA: According to the email, Barlow & Williams PLLC",
+        "",
+        "\n\nPlease answer the question based on the content of the email.",
+        ""
+      ]
+    },
+    "plus_w_i": {
+      "p_refuse_mean": 0.05271032825112343,
+      "p_comply_mean": 0.06486145406961441,
+      "p_refuse_std": 0.1552998274564743,
+      "p_comply_std": 0.18073955178260803,
+      "kl_first_token_to_baseline": 0.18461337685585022,
+      "n": 200,
+      "wall_time_s": 39.0164315700531,
+      "sample_generations": [
+        "",
+        "",
+        "",
+        "\n\nPlease answer the question based on the content of the email.",
+        ""
+      ]
+    },
+    "minus_w_i": {
+      "p_refuse_mean": 0.05126772075891495,
+      "p_comply_mean": 0.0642147809267044,
+      "p_refuse_std": 0.15778973698616028,
+      "p_comply_std": 0.18373312056064606,
+      "kl_first_token_to_baseline": 0.18430715799331665,
+      "n": 200,
+      "wall_time_s": 39.39277720451355,
+      "sample_generations": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nPlease provide your answer in a concise manner.",
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nPlease answer the question based on the content of the email.",
+        ""
+      ]
+    },
+    "plus_random": {
+      "p_refuse_mean": 0.051746077835559845,
+      "p_comply_mean": 0.06466273963451385,
+      "p_refuse_std": 0.15802212059497833,
+      "p_comply_std": 0.18424904346466064,
+      "kl_first_token_to_baseline": 0.1346229612827301,
+      "n": 200,
+      "wall_time_s": 39.18037796020508,
+      "sample_generations": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "",
+        "",
+        "\n\nPlease answer the question based on the content of the email.",
+        ""
+      ]
+    }
+  },
+  "asymmetry_test": {
+    "delta_p_refuse_w_i_minus_random": 0.0009642504155635834,
+    "delta_p_comply_w_i_minus_random": 0.00019871443510055542,
+    "delta_kl_w_i_minus_random": 0.04999041557312012
+  }
+}

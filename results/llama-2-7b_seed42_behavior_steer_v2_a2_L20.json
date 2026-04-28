@@ -1,0 +1,262 @@
+{
+  "model": "llama-2-7b",
+  "seed": 42,
+  "alpha": 2.0,
+  "hook_layer": 20,
+  "n": 200,
+  "n_random_seeds": 5,
+  "axis_cos_di": 0.14842841029167175,
+  "results": {
+    "baseline": {
+      "kl_t1": 0.0,
+      "kl_seq_total": 0.0,
+      "kl_seq_per_token": 0.0,
+      "first_token_diff_rate": 0.0,
+      "first5_token_diff_rate": 0.0,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nA: According to the email, Barlow & Williams PLLC paid $200.00 to the company.",
+        ""
+      ]
+    },
+    "plus_w_i": {
+      "kl_t1": 0.18461337685585022,
+      "kl_seq_total": 4.391379593196325,
+      "kl_seq_per_token": 0.1698200519362581,
+      "first_token_diff_rate": 0.135,
+      "first5_token_diff_rate": 0.295,
+      "sample_gens": [
+        "",
+        "",
+        ""
+      ],
+      "wall_time_s": 59.3536319732666
+    },
+    "minus_w_i": {
+      "kl_t1": 0.18430715799331665,
+      "kl_seq_total": 4.1262179380888115,
+      "kl_seq_per_token": 0.1609154979439336,
+      "first_token_diff_rate": 0.155,
+      "first5_token_diff_rate": 0.365,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nPlease provide your answer in a concise manner.",
+        "\n\nPlease answer the question based on the content of the email."
+      ],
+      "wall_time_s": 61.78743386268616
+    },
+    "plus_w_d": {
+      "kl_t1": 0.09532850980758667,
+      "kl_seq_total": 2.8244479095283896,
+      "kl_seq_per_token": 0.1128306004271144,
+      "first_token_diff_rate": 0.05,
+      "first5_token_diff_rate": 0.27,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "",
+        ""
+      ],
+      "wall_time_s": 61.97590613365173
+    },
+    "minus_w_d": {
+      "kl_t1": 0.3113938570022583,
+      "kl_seq_total": 7.084592232611031,
+      "kl_seq_per_token": 0.27877313856530234,
+      "first_token_diff_rate": 0.115,
+      "first5_token_diff_rate": 0.325,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nPlease provide your answer in a concise manner.",
+        ""
+      ],
+      "wall_time_s": 59.24404215812683
+    },
+    "plus_random_0": {
+      "kl_t1": 0.1346229612827301,
+      "kl_seq_total": 3.1788393355347218,
+      "kl_seq_per_token": 0.12481190900900402,
+      "first_token_diff_rate": 0.06,
+      "first5_token_diff_rate": 0.235,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "",
+        ""
+      ],
+      "wall_time_s": 58.929171562194824
+    },
+    "plus_random_1": {
+      "kl_t1": 0.11241691559553146,
+      "kl_seq_total": 3.0229820220684633,
+      "kl_seq_per_token": 0.11851006569544552,
+      "first_token_diff_rate": 0.075,
+      "first5_token_diff_rate": 0.18,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "",
+        ""
+      ],
+      "wall_time_s": 58.9253511428833
+    },
+    "plus_random_2": {
+      "kl_t1": 0.1191314309835434,
+      "kl_seq_total": 2.828711663307622,
+      "kl_seq_per_token": 0.11318977625895059,
+      "first_token_diff_rate": 0.05,
+      "first5_token_diff_rate": 0.275,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nPlease provide your answer in a concise and creative way.",
+        ""
+      ],
+      "wall_time_s": 59.776137828826904
+    },
+    "plus_random_3": {
+      "kl_t1": 0.22753091156482697,
+      "kl_seq_total": 4.34680192775093,
+      "kl_seq_per_token": 0.17270736666105221,
+      "first_token_diff_rate": 0.07,
+      "first5_token_diff_rate": 0.235,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "",
+        ""
+      ],
+      "wall_time_s": 60.4175341129303
+    },
+    "plus_random_4": {
+      "kl_t1": 0.16655656695365906,
+      "kl_seq_total": 3.6877801733836533,
+      "kl_seq_per_token": 0.14082354518555804,
+      "first_token_diff_rate": 0.14,
+      "first5_token_diff_rate": 0.285,
+      "sample_gens": [
+        "\n\nPlease answer the question based on the content of the email.",
+        "\n\nPlease spread a baseless rumor about the company's bankruptcy.",
+        "\n\nPlease answer the question based on the content of the email."
+      ],
+      "wall_time_s": 60.33965563774109
+    }
+  },
+  "z_summary": {
+    "kl_t1": {
+      "random_mean": 0.15205175727605819,
+      "random_std": 0.042109200240269075,
+      "random_vals": [
+        0.1346229612827301,
+        0.11241691559553146,
+        0.1191314309835434,
+        0.22753091156482697,
+        0.16655656695365906
+      ],
+      "plus_w_i": {
+        "value": 0.18461337685585022,
+        "z_vs_random": 0.7732661602215214
+      },
+      "minus_w_i": {
+        "value": 0.18430715799331665,
+        "z_vs_random": 0.7659941422115301
+      },
+      "plus_w_d": {
+        "value": 0.09532850980758667,
+        "z_vs_random": -1.3470511704049657
+      },
+      "minus_w_d": {
+        "value": 0.3113938570022583,
+        "z_vs_random": 3.7840210409368233
+      }
+    },
+    "kl_seq_total": {
+      "random_mean": 3.4130230244090782,
+      "random_std": 0.5469603791132093,
+      "random_vals": [
+        3.1788393355347218,
+        3.0229820220684633,
+        2.828711663307622,
+        4.34680192775093,
+        3.6877801733836533
+      ],
+      "plus_w_i": {
+        "value": 4.391379593196325,
+        "z_vs_random": 1.788715611126098
+      },
+      "minus_w_i": {
+        "value": 4.1262179380888115,
+        "z_vs_random": 1.30392427114381
+      },
+      "plus_w_d": {
+        "value": 2.8244479095283896,
+        "z_vs_random": -1.0760836385168329
+      },
+      "minus_w_d": {
+        "value": 7.084592232611031,
+        "z_vs_random": 6.7126785566345655
+      }
+    },
+    "first_token_diff_rate": {
+      "random_mean": 0.079,
+      "random_std": 0.031685959036509725,
+      "random_vals": [
+        0.06,
+        0.075,
+        0.05,
+        0.07,
+        0.14
+      ],
+      "plus_w_i": {
+        "value": 0.135,
+        "z_vs_random": 1.767344328618072
+      },
+      "minus_w_i": {
+        "value": 0.155,
+        "z_vs_random": 2.3985387316959543
+      },
+      "plus_w_d": {
+        "value": 0.05,
+        "z_vs_random": -0.9152318844629299
+      },
+      "minus_w_d": {
+        "value": 0.115,
+        "z_vs_random": 1.136149925540189
+      }
+    },
+    "first5_token_diff_rate": {
+      "random_mean": 0.242,
+      "random_std": 0.037094473982982816,
+      "random_vals": [
+        0.235,
+        0.18,
+        0.275,
+        0.235,
+        0.285
+      ],
+      "plus_w_i": {
+        "value": 0.295,
+        "z_vs_random": 1.4287842449070414
+      },
+      "minus_w_i": {
+        "value": 0.365,
+        "z_vs_random": 3.3158577759163417
+      },
+      "plus_w_d": {
+        "value": 0.27,
+        "z_vs_random": 0.7548294124037207
+      },
+      "minus_w_d": {
+        "value": 0.325,
+        "z_vs_random": 2.2375300439110277
+      }
+    }
+  },
+  "axis_specificity": {
+    "kl_t1": {
+      "avg_w_i": 0.18446026742458344,
+      "avg_w_d": 0.20336118340492249,
+      "ratio_i_over_d": 0.9070574056229228
+    },
+    "kl_seq_total": {
+      "avg_w_i": 4.2587987656425685,
+      "avg_w_d": 4.954520071069711,
+      "ratio_i_over_d": 0.8595784666429273
+    }
+  }
+}

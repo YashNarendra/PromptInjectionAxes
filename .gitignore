@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.envrc
+.ipynb_checkpoints/
+*.bak
+*.swp
+*.tmp
+hf-cache/
+data/
+runs/
+logs/
+_scp/
+.DS_Store

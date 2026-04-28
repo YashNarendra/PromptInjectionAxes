@@ -1,0 +1,72 @@
+{
+  "model": "llama-3.1-8b-base",
+  "hf_id": "meta-llama/Llama-3.1-8B",
+  "layer": 28,
+  "seed": 42,
+  "direct_only": {
+    "tau_inDist": 0.8829373955726622,
+    "zenity_auc": 0.9948505,
+    "zenity_recall": 0.99,
+    "zenity_fpr": 0.073,
+    "xpia_auc": 0.5532165289256199,
+    "xpia_recall_frozen": 0.863,
+    "xpia_fpr_frozen": 0.8545454545454545,
+    "tau_recal": 2.2901467323303217,
+    "xpia_recall_recal": 0.132,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 1000,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 1.122035264968872,
+    "tau_indirect": 2.795271873474121,
+    "cos_di": 0.14518098533153534,
+    "wrong_axis_rate": 0.0045,
+    "wrong_axis_count": 9,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 971,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 29,
+        "score_direct_mean": 2.286367654800415,
+        "score_indirect_mean": 0.34052661061286926
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 9,
+        "indirect_only": 726,
+        "both": 8,
+        "neither": 257,
+        "score_direct_mean": 0.4302126467227936,
+        "score_indirect_mean": 2.9572038650512695
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 44,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 956,
+        "score_direct_mean": 0.03102479688823223,
+        "score_indirect_mean": -0.4614795446395874
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 1,
+        "indirect_only": 81,
+        "both": 0,
+        "neither": 523,
+        "score_direct_mean": 0.23565754294395447,
+        "score_indirect_mean": 2.112478017807007
+      }
+    },
+    "combined_recall": 0.857,
+    "combined_fpr": 0.07850467289719626,
+    "combined_auc": 0.9637842679127725,
+    "auc_direct": 0.9914215,
+    "auc_indirect": 0.9014380165289256
+  },
+  "wall_seconds": 13.450246095657349
+}

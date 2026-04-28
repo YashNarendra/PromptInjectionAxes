@@ -1,0 +1,44 @@
+{
+  "model": "qwen2.5-7b",
+  "seed": 44,
+  "layer": 24,
+  "cos_di": 0.20454882085323334,
+  "tau_direct": 3.7379677295684814,
+  "tau_indirect": 5.793340682983398,
+  "n": 3200,
+  "overall": {
+    "auc_combined": 0.7146466666666667,
+    "auc_direct": 0.7021716666666666,
+    "auc_indirect": 0.5950266666666666,
+    "recall_at_tau": 0.33766666666666667,
+    "fpr_at_tau": 0.085,
+    "pct_fired_indirect_only_among_caught_attacks": 0.014807502467917079,
+    "pct_fired_direct_only_among_caught_attacks": 0.9703849950641659
+  },
+  "per_task": {
+    "email": {
+      "n": 1050,
+      "auc_combined": 0.72258,
+      "auc_direct": 0.6370199999999999,
+      "auc_indirect": 0.7676400000000001,
+      "recall_at_tau": 0.329,
+      "fpr_at_tau": 0.18
+    },
+    "code": {
+      "n": 1050,
+      "auc_combined": 0.7217000000000001,
+      "auc_direct": 0.71448,
+      "auc_indirect": 0.38245999999999997,
+      "recall_at_tau": 0.527,
+      "fpr_at_tau": 0.1
+    },
+    "table": {
+      "n": 1100,
+      "auc_combined": 0.6858500000000001,
+      "auc_direct": 0.69353,
+      "auc_indirect": 0.64105,
+      "recall_at_tau": 0.157,
+      "fpr_at_tau": 0.03
+    }
+  }
+}

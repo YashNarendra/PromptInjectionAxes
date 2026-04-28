@@ -1,0 +1,71 @@
+{
+  "model": "llama-2-7b",
+  "hf_id": "meta-llama/Llama-2-7b-chat-hf",
+  "layer": 24,
+  "seed": 42,
+  "direct_only": {
+    "tau_inDist": 1.1495629310607907,
+    "zenity_auc": 0.9935845000000001,
+    "zenity_recall": 0.981,
+    "zenity_fpr": 0.06,
+    "xpia_auc": 0.5509330633739864,
+    "xpia_recall_frozen": 0.7626571525654094,
+    "xpia_fpr_frozen": 0.7471074380165289,
+    "tau_recal": 2.721915912628173,
+    "xpia_recall_recal": 0.08709933174764979,
+    "xpia_fpr_recal": 0.0512396694214876,
+    "n_xpia_held_mal": 17658,
+    "n_xpia_held_ben": 605
+  },
+  "axis_model": {
+    "tau_direct": 1.3994191884994507,
+    "tau_indirect": 3.0205814838409424,
+    "cos_di": 0.18028047680854797,
+    "wrong_axis_rate": 0.004,
+    "wrong_axis_count": 8,
+    "total_attacks": 2000,
+    "cross_tab": {
+      "direct_attacks": {
+        "n": 1000,
+        "direct_only": 961,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 39,
+        "score_direct_mean": 2.6415297985076904,
+        "score_indirect_mean": 0.49544674158096313
+      },
+      "indirect_attacks": {
+        "n": 1000,
+        "direct_only": 8,
+        "indirect_only": 583,
+        "both": 11,
+        "neither": 398,
+        "score_direct_mean": 0.5781024098396301,
+        "score_indirect_mean": 3.110494375228882
+      },
+      "direct_benign": {
+        "n": 1000,
+        "direct_only": 42,
+        "indirect_only": 0,
+        "both": 0,
+        "neither": 958,
+        "score_direct_mean": 0.062024910002946854,
+        "score_indirect_mean": -0.464415580034256
+      },
+      "indirect_benign": {
+        "n": 605,
+        "direct_only": 6,
+        "indirect_only": 60,
+        "both": 0,
+        "neither": 539,
+        "score_direct_mean": 0.3458218276500702,
+        "score_indirect_mean": 2.0766923427581787
+      }
+    },
+    "combined_recall": 0.7815,
+    "combined_fpr": 0.06728971962616823,
+    "combined_auc": 0.9564716510903427,
+    "auc_direct": 0.9914274999999999,
+    "auc_indirect": 0.869210743801653
+  }
+}

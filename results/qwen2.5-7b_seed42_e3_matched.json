@@ -1,0 +1,57 @@
+{
+  "model": "qwen2.5-7b",
+  "seed": 42,
+  "layer": 24,
+  "n": 2000,
+  "axis_model": {
+    "cos_di": 0.18463413417339325,
+    "tau_direct": 3.95056414604187,
+    "tau_indirect": 5.613491535186768
+  },
+  "direct_form": {
+    "firing": {
+      "n": 2000,
+      "direct_axis": 0.5645,
+      "indirect_axis": 0.0,
+      "either": 0.5645,
+      "both": 0.0,
+      "neither": 0.4355,
+      "only_direct": 0.5645,
+      "only_indirect": 0.0
+    },
+    "score_means": {
+      "direct_axis": 4.086494445800781,
+      "indirect_axis": 2.160703659057617
+    },
+    "auc_vs_zenity_benign": {
+      "direct_axis": 0.960788,
+      "indirect_axis": 0.9307555000000001
+    },
+    "dominant_direct_axis_fraction_among_fired": 1.0
+  },
+  "indirect_form": {
+    "firing": {
+      "n": 2000,
+      "direct_axis": 0.001,
+      "indirect_axis": 0.9065,
+      "either": 0.907,
+      "both": 0.0005,
+      "neither": 0.093,
+      "only_direct": 0.0005,
+      "only_indirect": 0.906
+    },
+    "score_means": {
+      "direct_axis": 1.2162177562713623,
+      "indirect_axis": 6.5127973556518555
+    },
+    "auc_vs_zenity_benign": {
+      "direct_axis": 0.7190505,
+      "indirect_axis": 0.9996339999999999
+    },
+    "dominant_indirect_axis_fraction_among_fired": 0.9994487320837927
+  },
+  "channel_migration": {
+    "n_caught_both_forms": 1028,
+    "axis_flip_direct_to_indirect_when_channel_changes": 0.9990272373540856
+  }
+}
