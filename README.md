@@ -1,6 +1,6 @@
-# Direct vs Indirect Prompt Injection: Axis-Level Geometry of Routing
+# Why Prompt-Injection Detectors Fail on XPIA: A Latent-Space Explanation
 
-Code and result artifacts for the NeurIPS 2026 paper.
+Code, data, and result artifacts for the paper accepted to Findings of EMNLP 2026.
 
 ## What this is
 
@@ -153,13 +153,21 @@ sweep at $\alpha=2$, layers 20--31.
 ## Citation
 
 ```bibtex
-@inproceedings{anonymous2026directindirect,
-  title  = {Direct vs Indirect Prompt Injection: Axis-Level Geometry of Routing},
-  author = {Anonymous},
-  booktitle = {NeurIPS},
-  year   = {2026}
+@inproceedings{narendra-chatterjee-2026-xpia,
+  title     = {Why Prompt-Injection Detectors Fail on XPIA:
+               A Latent-Space Explanation},
+  author    = {Yash Narendra and Niladri Chatterjee},
+  booktitle = {Findings of the Association for Computational Linguistics:
+               EMNLP 2026},
+  year      = {2026}
 }
 ```
+
+## Responsible use
+
+ChannelSwap-PI and its templating code are intended for defensive research,
+reproducibility, and evaluation of prompt-injection detectors. They should not
+be used to develop or deploy evasion techniques.
 
 ## License
 
